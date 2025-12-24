@@ -1,0 +1,87 @@
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="Table1">
+      <xs:complexType>
+        <xs:sequence>
+          <xs:element name="clientid" type="xs:long" minOccurs="0" />
+          <xs:element name="ClientComplaintID" type="xs:long" minOccurs="0" />
+          <xs:element name="ComplainNo" type="xs:string" minOccurs="0" />
+          <xs:element name="ComplainDate" type="xs:dateTime" minOccurs="0" />
+          <xs:element name="ModuleTypeID" type="xs:long" minOccurs="0" />
+          <xs:element name="ModuleID" type="xs:long" minOccurs="0" />
+          <xs:element name="FormName" type="xs:string" minOccurs="0" />
+          <xs:element name="ComplainDescription" type="xs:string" minOccurs="0" />
+          <xs:element name="ContactName" type="xs:string" minOccurs="0" />
+          <xs:element name="ContactEmail" type="xs:string" minOccurs="0" />
+          <xs:element name="ContactMobileNo" type="xs:string" minOccurs="0" />
+          <xs:element name="RootCause" type="xs:string" minOccurs="0" />
+          <xs:element name="RootCauseDate" type="xs:dateTime" minOccurs="0" />
+          <xs:element name="CorrectiveAction" type="xs:string" minOccurs="0" />
+          <xs:element name="CorrectiveActionDate" type="xs:dateTime" minOccurs="0" />
+          <xs:element name="PreventiveAction" type="xs:string" minOccurs="0" />
+          <xs:element name="PreventiveActionDate" type="xs:dateTime" minOccurs="0" />
+          <xs:element name="InternalRemarks" type="xs:string" minOccurs="0" />
+          <xs:element name="IsClosed" type="xs:boolean" minOccurs="0" />
+          <xs:element name="ClosedBy" type="xs:string" minOccurs="0" />
+          <xs:element name="ClosedByDatetime" type="xs:string" minOccurs="0" />
+          <xs:element name="Support1UserID" type="xs:long" minOccurs="0" />
+          <xs:element name="Support2UserID" type="xs:string" minOccurs="0" />
+          <xs:element name="Developer1UserID" type="xs:long" minOccurs="0" />
+          <xs:element name="Developer2UserID" type="xs:string" minOccurs="0" />
+          <xs:element name="QAUserID" type="xs:string" minOccurs="0" />
+          <xs:element name="DevelopmentFromDate" type="xs:string" minOccurs="0" />
+          <xs:element name="DevelopmentToDate" type="xs:string" minOccurs="0" />
+          <xs:element name="QAFromDate" type="xs:string" minOccurs="0" />
+          <xs:element name="QAToDate" type="xs:string" minOccurs="0" />
+          <xs:element name="ClientCommitmentDate" type="xs:string" minOccurs="0" />
+          <xs:element name="ClientPublishDate" type="xs:string" minOccurs="0" />
+          <xs:element name="Status" type="xs:long" minOccurs="0" />
+          <xs:element name="RootCauseBy" type="xs:string" minOccurs="0" />
+          <xs:element name="CorrectiveActionBy" type="xs:string" minOccurs="0" />
+          <xs:element name="PreventiveActionBy" type="xs:string" minOccurs="0" />
+        </xs:sequence>
+      </xs:complexType>
+    </xs:element>
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element ref="Table1" />
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table1>
+    <clientid>1</clientid>
+    <ClientComplaintID>1</ClientComplaintID>
+    <ComplainNo>CMP-001</ComplainNo>
+    <ComplainDate>2025-06-05T13:55:39+05:30</ComplainDate>
+    <ModuleTypeID>2</ModuleTypeID>
+    <ModuleID>3</ModuleID>
+    <FormName>FormA</FormName>
+    <ComplainDescription>Test complaint entry</ComplainDescription>
+    <ContactName>Vishal Thayyil</ContactName>
+    <ContactEmail>thayyilvishal10@gmail.com</ContactEmail>
+    <ContactMobileNo>9876543210</ContactMobileNo>
+    <RootCause>Test root cause</RootCause>
+    <RootCauseDate>2025-06-05T13:55:39+05:30</RootCauseDate>
+    <CorrectiveAction>Test corrective</CorrectiveAction>
+    <CorrectiveActionDate>2025-06-05T13:55:39+05:30</CorrectiveActionDate>
+    <PreventiveAction>Test preventive</PreventiveAction>
+    <PreventiveActionDate>2025-06-05T13:55:39+05:30</PreventiveActionDate>
+    <InternalRemarks>Internal remarks</InternalRemarks>
+    <IsClosed>false</IsClosed>
+    <ClosedBy>3</ClosedBy>
+    <Support1UserID>3</Support1UserID>
+    <Support2UserID>3</Support2UserID>
+    <Developer1UserID>2</Developer1UserID>
+    <Developer2UserID>2</Developer2UserID>
+    <DevelopmentFromDate>01 Jun,2025</DevelopmentFromDate>
+    <DevelopmentToDate>30 Jun,2025</DevelopmentToDate>
+    <ClientCommitmentDate>07 Jul,2025</ClientCommitmentDate>
+    <ClientPublishDate>05 Jul,2025</ClientPublishDate>
+    <Status>1</Status>
+    <RootCauseBy>3</RootCauseBy>
+    <CorrectiveActionBy>3</CorrectiveActionBy>
+    <PreventiveActionBy>3</PreventiveActionBy>
+  </Table1>
+</NewDataSet>

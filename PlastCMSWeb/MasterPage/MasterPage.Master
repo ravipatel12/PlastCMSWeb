@@ -1,0 +1,113 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="MasterPage.master.cs" Inherits="PlastCMSWeb.MasterPage.MasterPage" %>
+
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title>Welcome To PlastERP</title>
+    <script type="text/javascript" src='<%= Page.ResolveClientUrl("~/Content/js/jquery-3.6.1.min.js" ) %>'></script>
+    <script type="text/javascript" src='<%= Page.ResolveClientUrl("~/Content/js/jquery-3.6.1.min.js" ) %>'></script>
+    <script type="text/javascript" src='<%= Page.ResolveClientUrl("~/Content/js/bootstrap.min.js" ) %>'></script>
+    <script type="text/javascript" src='<%= Page.ResolveClientUrl("~/Content/js/zebra_datepicker.min.js" ) %>'></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,300;0,400;1,300;1,400&amp;family=Oswald:wght@300;400&amp;display=swap" />
+    <link rel="stylesheet" href="../Content/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="../Content/css/style.css" />
+    <link rel="stylesheet" href="../Content/css/themify-icons.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link href="../Content/css/calenderstyle.css" rel="stylesheet" />
+    <script type="text/javascript">
+        $(document).ready(function () {
+            $(document).on('click', '[id^="MenuId_"]', function () {
+
+                var ID = ((this.id.split('_'))[1]).toString();
+                $('#<%=hddMenuId.ClientID%>').val(ID);
+                $('#<%=btnMenu.ClientID%>').click();
+            });
+        });
+    </script>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server" class="form">
+        <header class="text-white">
+            <nav class="navbar navbar-expand-lg navbar-dark">
+                <div class="container-fluid">
+
+                    <a class="navbar-brand" href="../Home.aspx">
+                        <img src="../Content/img/logo.png" alt="Logo" class="logo"></a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <a href="../Home.aspx" class="btn btn-outline-light d-lg-none ms-2">
+                        <!-- Add to Cart Button -->
+                        <i class="fa fa-home" aria-hidden="true"></i>
+                    </a>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <input type="hidden" id="hddMenuId" value="0" runat="server" />
+                        <asp:Button runat="server" ID="btnMenu" Style="display: none;" OnClick="btnMenu_Click" />
+                        <ul class="navbar-nav" runat="server" id="dvMenu">
+                            <li class="nav-item">
+                                <a class="nav-link" href="/frmComplainEntry" runat="server" id="A1">
+                                    <%--<i class="fas fa-comment-dots"></i>--%>
+                                    Complaint
+                                </a>
+                            </li>
+                        </ul>
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item">
+                                <a class="nav-link" href="#" runat="server" id="Logout">
+                                    <i class="fas fa-sign-out-alt"></i>Logout
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <main>
+            <%--commented by vishal start--%>
+
+            <%--<div class="container">
+				<div class="card" style="border: 0px;">
+        <div class="form">
+            <asp:ScriptManager ID="ScriptManager1" runat="server">
+    </asp:ScriptManager>
+        
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+             <!-- Footer -->
+        </div>
+   </div>
+     </div>--%>
+            <%--commented by vishal End--%>
+
+            <%--Added by vishal start--%>.
+            <main class="container-fluid py-3">
+                <asp:ScriptManager ID="ScriptManager1" runat="server"></asp:ScriptManager>
+                <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server" />
+            </main>
+            <%--Added by vishal End--%>.
+
+
+
+        </main>
+    </form>
+    <footer id="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <p style="color: #fff; margin-bottom: 0px;">© 2025 PlasERP. All right reserved.</p>
+                </div>
+                <div class="col-md-8">
+                    <p style="color: #fff; margin-bottom: 0px;">Designed &amp; Managed by <a href="#" target="_blank" style="color: #fff">Plastemart</a></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+

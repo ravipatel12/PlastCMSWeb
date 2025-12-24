@@ -1,0 +1,57 @@
+**************************DistributorGatewayService.svc.cs*************************
+
+			    case ActionType.GetAutoCompleteXML:
+                                returnstr = objDB.sqlSelect(Select.GetAutoCompleteXML, InXML, outputType);
+                                break;
+                            case ActionType.GetSalesDashBoardsDataXML:
+                                returnstr = objDB.sqlSelect(Select.GetSalesDashBoardsDataXML, InXML, outputType);
+                                break;
+                            case ActionType.GetYearMasterXML:
+                                returnstr = objDB.sqlSelect(Select.GetYearMasterXML, InXML, outputType);
+                                break;
+                            case ActionType.GetItemMasterXML:
+                                returnstr = objDB.sqlSelect(Select.GetItemMasterXML, InXML, outputType);
+                                break;
+                            case ActionType.GetUserMasterXML:
+                                returnstr = objDB.sqlSelect(Select.GetUserMasterXML, InXML, outputType);
+                                break;
+  
+*********************************clsServiceObjects.cs**********************************
+
+	GetAutoCompleteXML,
+        GetSalesDashBoardsDataXML,
+        GetYearMasterXML,
+        GetItemMasterXML,
+        GetUserMasterXML,
+
+*********************************DataAccessLayer.cs***********************************
+		    case Select.GetAutoCompleteXML:
+                        strSPName = "GetAutoCompleteXML";
+                        break;
+                    case Select.GetSalesDashBoardsDataXML:
+                        strSPName = "GetSalesDashBoardsDataXML";
+                        break;
+                    case Select.GetYearMasterXML:
+                        strSPName = "GetYearMasterXML";
+                        break;
+                    case Select.GetItemMasterXML:
+                        strSPName = "GetItemMasterXML";
+                        break;
+                    case Select.GetUserMasterXML:
+                        strSPName = "GetUserMasterXML";
+                        break;
+
+************************************ClsDataInteract.cs*********************************
+		
+	GetAutoCompleteXML = 40,
+        GetSalesDashBoardsDataXML = 41,
+        GetYearMasterXML=42,
+        GetItemMasterXML = 43,
+        GetUserMasterXML=44
+
+
+
+
+
+
+                              
